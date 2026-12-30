@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Questões de farmácia PMMG</title>
+<meta name="description" content="180 questões comentadas das provas de farmacêutico da PMMG (2013, 2017, 2023 e 2024), com gabarito oficial, simulado e revisão.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Questões de farmácia PMMG">
+<meta property="og:description" content="180 questões comentadas das provas de farmacêutico da PMMG (2013, 2017, 2023 e 2024), com gabarito oficial, simulado e revisão.">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone.png">
+<meta name="apple-mobile-web-app-title" content="Farmácia PMMG">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* Estrutura e medidas seguem o Human Interface Guidelines: estilos de texto do iOS, cores semânticas,
+   fundo agrupado, alvos de 44 pt, uma cor de ação e estado nunca indicado só por cor. */
+:root{color-scheme:light;
+  --fundo:#F2F2F7;--cel:#FFFFFF;--cel2:#E5E5EA;--preme:#E9E9EE;
+  --tx:#000000;--tx2:rgba(60,60,67,.78);--sep:rgba(60,60,67,.29);
+  --az:#0A64E0;--acao:#0A64E0;--az0:rgba(10,100,224,.12);
+  --vd:#1F7A35;--vm:#D70015;--lj:#9A4A00;--sobre:#FFFFFF;
+  --vidro:rgba(250,250,252,.86);--borda:rgba(60,60,67,.14);--sombra:0 8px 28px rgba(0,0,0,.12)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --fundo:#000000;--cel:#1C1C1E;--cel2:#2C2C2E;--preme:#2C2C2E;
+  --tx:#FFFFFF;--tx2:rgba(235,235,245,.68);--sep:rgba(84,84,88,.65);
+  --az:#4DA3FF;--acao:#0F6BEA;--az0:rgba(77,163,255,.2);
+  --vd:#30D158;--vm:#FF6961;--lj:#FFB340;--sobre:#000000;
+  --vidro:rgba(38,38,40,.86);--borda:rgba(255,255,255,.14);--sombra:0 8px 28px rgba(0,0,0,.5)}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --fundo:#000000;--cel:#1C1C1E;--cel2:#2C2C2E;--preme:#2C2C2E;
+  --tx:#FFFFFF;--tx2:rgba(235,235,245,.68);--sep:rgba(84,84,88,.65);
+  --az:#4DA3FF;--acao:#0F6BEA;--az0:rgba(77,163,255,.2);
+  --vd:#30D158;--vm:#FF6961;--lj:#FFB340;--sobre:#000000;
+  --vidro:rgba(38,38,40,.86);--borda:rgba(255,255,255,.14);--sombra:0 8px 28px rgba(0,0,0,.5)}
+@media (prefers-contrast:more){:root{--tx2:var(--tx);--sep:currentColor;--borda:currentColor}}
+
+*{box-sizing:border-box;min-width:0}
+html{font-size:106.25%;-webkit-text-size-adjust:100%;height:100%}
+/* no iPhone e no iPad, acompanha o tamanho de texto escolhido nos Ajustes */
+@supports (font:-apple-system-body){@media (hover:none) and (pointer:coarse){html{font:-apple-system-body}}}
+body{margin:0;min-height:100%;background:var(--fundo);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:1rem;line-height:1.47;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+b{font-weight:600}
+a{color:var(--az);text-decoration:none}
+button,input{font:inherit;color:inherit;margin:0}
+button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+button,a,label{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus{outline:none}
+:focus-visible{outline:3px solid var(--az);outline-offset:2px}
+h1:focus-visible,.res:focus-visible{outline:none}
+[hidden]{display:none!important}
+svg{display:block;flex:none;width:1.41rem;height:1.41rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* estilos de texto */
+h1{font-size:min(2rem,11vw);line-height:1.2;font-weight:700;letter-spacing:.005em;text-wrap:balance}
+h2{font-size:.882rem;line-height:1.33;font-weight:600;color:var(--tx2)}
+h3{font-size:1rem;line-height:1.29;font-weight:600}
+.sub{font-size:.882rem;line-height:1.35;color:var(--tx2)}
+.rod{font-size:.765rem;line-height:1.4;color:var(--tx2)}
+
+/* tela */
+main{--lado:max(16px,calc(50% - 22rem));position:relative;display:flex;flex-direction:column;width:100%;min-height:100vh;min-height:100dvh;padding:0 var(--lado) 7rem;overflow-x:clip}
+#vista{display:flex;flex-direction:column;flex:1}
+#vista>h1{margin:.1rem 4px 0}
+#vista>.sub{margin:.3rem 4px 0}
+#vista>h2,#achados>h2{margin:1.7rem 16px .45rem}
+#vista>.rod{margin:.5rem 16px 0}
+.par{display:flex;justify-content:space-between;gap:1rem}.par span+span{font-weight:400;font-variant-numeric:tabular-nums}
+#painel h4{margin:1.1rem 16px .45rem;font-size:.882rem;line-height:1.33;font-weight:600;color:var(--tx2)}#painel h4:first-child{margin-top:0}
+.solta+h1{padding-top:1.25rem}
+
+/* barra do topo: transparente até o título grande sair da tela */
+.barra{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px;margin:0 -16px;padding:8px 16px;min-height:60px}
+.barra::before{content:"";position:absolute;inset:0 -50vw;z-index:-1;background:var(--vidro);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--borda);opacity:0}
+.barra.fixa::before{opacity:1}
+.barra>.nome{grid-column:2;text-align:center;font-size:min(1rem,21px);font-weight:600;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0}
+.barra.fixa>.nome,.barra>.nome.sempre{opacity:1}
+.nome small{display:block;font-size:min(.765rem,16px);font-weight:400;color:var(--tx2);font-variant-numeric:tabular-nums}
+.solta{height:0;min-height:0;padding:0;pointer-events:none}
+.solta::before{height:48px;inset:0 -50vw auto}
+.solta>.nome{position:absolute;inset:0 16px auto;line-height:48px}
+.redondo{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--vidro);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 0 0 1px var(--borda);color:var(--tx)}
+.redondo svg{width:min(1.41rem,25px);height:min(1.41rem,25px)}
+.redondo:active{background:var(--cel2)}
+.redondo:disabled{color:var(--tx2);opacity:.45;cursor:default}
+.redondo[aria-pressed="true"]{color:var(--az)}
+.redondo[aria-pressed="true"] svg{fill:currentColor}
+
+/* lista agrupada */
+.grupo{background:var(--cel);border-radius:1.25rem;overflow:hidden}
+.grupo.solo{margin-top:1.3rem}
+.linha{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:.6rem;width:100%;min-height:3.06rem;padding:.65rem 1rem;color:var(--tx)}
+.linha.com{grid-template-columns:auto minmax(0,1fr) auto}
+.linha+.linha::before{content:"";position:absolute;top:0;left:1rem;right:1rem;height:1px;background:var(--sep);transform:scaleY(.5)}
+.linha.com+.linha.com::before{left:3.1rem}
+a.linha:active,button.linha:active{background:var(--preme)}
+.linha .t{line-height:1.29}
+.linha .d{display:block;font-size:.882rem;line-height:1.33;color:var(--tx2);margin-top:.1rem}
+.linha .v{display:flex;align-items:center;gap:.35rem;color:var(--tx2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.linha .v svg{width:1rem;height:1rem;stroke-width:2.6;opacity:.6}
+.linha .v svg.fora{opacity:1;color:var(--az)}
+.linha.perigo{color:var(--vm)}
+.linha.acao{color:var(--az)}
+.est{width:1.5rem;height:1.5rem;color:var(--tx2)}
+.est.c{color:var(--vd)}.est.e{color:var(--vm)}
+
+/* botões */
+.prim{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.06rem;padding:.6rem 1.4rem;border-radius:999px;background:var(--acao);color:#fff;font-weight:600;line-height:1.25;text-align:center}
+.prim:active{filter:brightness(.88)}
+.prim:disabled{background:var(--cel2);color:var(--tx2);cursor:default;filter:none}
+.sec{display:flex;align-items:center;justify-content:center;min-height:3.06rem;padding:.6rem 1.4rem;border-radius:999px;background:var(--az0);color:var(--az);font-weight:600;text-align:center}
+.sec:active{filter:brightness(.92)}
+.botoes{display:grid;gap:.6rem;margin-top:1.2rem}
+
+/* folha de respostas */
+.folha{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr));gap:.55rem;padding:1rem;justify-items:center}
+.num{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border-radius:50%;background:var(--cel2);color:var(--tx);font-size:.941rem;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.num svg{width:.7rem;height:.7rem;stroke-width:4;margin-top:.12rem}
+.num.c{background:var(--vd);color:var(--sobre)}
+.num.e{background:var(--vm);color:var(--sobre)}
+.num.f{background:var(--acao);color:#fff}
+.num.x{background:none;box-shadow:inset 0 0 0 1.5px var(--sep);color:var(--tx2);text-decoration:line-through}
+.num.aqui{outline:3px solid var(--az);outline-offset:2px}
+.num:active{filter:brightness(.88)}
+
+/* questão */
+#vista>.origem{margin:.2rem 4px .75rem}
+.enun{display:grid;gap:.8rem;padding:0 4px}
+.enun>.grupo{margin:0 -4px}
+.elo{color:var(--az)}
+u{text-underline-offset:.18em;text-decoration-thickness:1.5px}
+.quadro{background:var(--cel);border-radius:1rem;padding:.8rem 1rem;font-size:.941rem;display:grid;gap:.4rem}
+.itens{display:grid;gap:.8rem}
+.itens>li{display:grid;grid-template-columns:2.1rem minmax(0,1fr);column-gap:.3rem}
+.itens .r{font-weight:600;font-variant-numeric:tabular-nums}
+.itens p{grid-column:2}
+.nota{font-size:.882rem;line-height:1.4;color:var(--tx2);margin-top:.25rem}
+.nota b{color:var(--tx)}
+.colunas{background:var(--cel);border-radius:1rem;padding:.3rem 1rem}
+.colunas li{display:grid;grid-template-columns:1.7rem minmax(0,1fr);padding:.45rem 0;line-height:1.35}
+.colunas li+li{border-top:1px solid var(--sep)}
+.colunas .r{font-weight:600}
+.tab{background:var(--cel);border-radius:1rem;overflow-x:auto;font-size:.882rem;line-height:1.35}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:.55rem .6rem;border-bottom:1px solid var(--sep)}
+th:first-child,td:first-child{padding-left:1rem}
+th{font-weight:600}
+.tab p{padding:.6rem 1rem}
+
+.alts{margin-top:1.2rem}
+.alt{position:relative;display:grid;grid-template-columns:2rem minmax(0,1fr);column-gap:.7rem;padding:.8rem 1rem;min-height:3.3rem;align-items:start;cursor:pointer;line-height:1.4}
+.alt+.alt::before{content:"";position:absolute;top:0;left:3.7rem;right:1rem;height:1px;background:var(--sep);transform:scaleY(.5)}
+label.alt:active{background:var(--preme)}
+.alt input{position:absolute;opacity:0;width:1px;height:1px;left:1.5rem;top:1.5rem}
+.letra{width:1.8rem;height:1.8rem;border-radius:50%;display:grid;place-items:center;font-size:.882rem;font-weight:600;line-height:1;box-shadow:inset 0 0 0 1.5px var(--tx2);color:var(--tx)}
+.letra svg{width:1.05rem;height:1.05rem;stroke-width:3.2}
+.alt .tx{padding-top:.18rem}
+.alt input:checked+.letra{background:var(--acao);box-shadow:none;color:#fff}
+.alt input:focus-visible+.letra{outline:3px solid var(--az);outline-offset:2px}
+.alt.fim{cursor:default}
+.alt.certa .letra{background:var(--vd);box-shadow:none;color:var(--sobre)}
+.alt.errada .letra{background:var(--vm);box-shadow:none;color:var(--sobre)}
+.selo{display:block;font-size:.882rem;font-weight:600;line-height:1.35;margin-top:.25rem}
+.certa .selo{color:var(--vd)}.errada .selo{color:var(--vm)}
+
+.res{display:flex;align-items:flex-start;gap:.55rem;margin:1.6rem 4px 0;scroll-margin-top:76px;font-size:1.294rem;line-height:1.27;font-weight:700;color:var(--tx)}
+.res svg{width:1.6rem;height:1.6rem;stroke-width:2.6}
+.res.c svg{color:var(--vd)}.res.e svg{color:var(--vm)}.res.x svg{color:var(--tx2)}
+.res small{display:block;font-size:1rem;font-weight:400;line-height:1.4}
+.res+.enun,.res+.alts{margin-top:.9rem}
+.texto{margin-top:1.2rem;padding:1rem;display:grid;gap:.45rem}
+.texto h3{display:flex;align-items:center;gap:.4rem}
+.texto h3:not(:first-child){margin-top:.7rem}
+.texto h3 svg{width:1.15rem;height:1.15rem}
+.texto h3.lj{color:var(--lj)}
+.texto a{display:inline-flex;align-items:center;gap:.3rem;min-height:2rem}
+.texto a svg{width:.9rem;height:.9rem;stroke-width:2.6}
+.novo{animation:surge .22s ease-out}
+@keyframes surge{from{opacity:0}}
+.refaz{align-self:center;min-height:44px;padding:0 1rem;margin-top:.6rem;color:var(--az)}
+.refaz:active{opacity:.5}
+
+.acoes{position:sticky;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:6;margin-top:auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:min(.6rem,12px);align-items:center}
+.folga{flex:none;height:1.6rem}
+.acoes .redondo{width:clamp(44px,3.06rem,58px);height:clamp(44px,3.06rem,58px);box-shadow:0 0 0 1px var(--borda),var(--sombra)}
+.acoes .prim{min-height:clamp(44px,3.06rem,58px);font-size:min(1rem,7vw);padding:.3rem .6rem;box-shadow:var(--sombra)}
+.acoes .prim:disabled{box-shadow:0 0 0 1px var(--borda),var(--sombra)}
+.tocando main{padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+.tocando #abas{display:none}
+
+/* desempenho */
+.placar{padding:1rem;display:grid;gap:.7rem}
+.placar .g{font-size:1.294rem;line-height:1.27;font-weight:700;font-variant-numeric:tabular-nums}
+.fita{display:flex;gap:2px;height:.6rem;border-radius:999px;overflow:hidden;background:var(--cel2)}
+.fita{position:relative}.fita b{position:absolute;left:calc(60% - 1px);top:0;bottom:0;width:2px;background:var(--tx)}
+.fita i{display:block}.fita .c{background:var(--vd)}.fita .e{background:var(--vm)}
+.legenda{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;font-size:.882rem;color:var(--tx2)}
+.legenda span{display:flex;align-items:center;gap:.35rem}
+.legenda svg{width:1rem;height:1rem;stroke-width:3}
+
+/* busca */
+.campo{position:relative;margin-top:1rem}
+.campo input{width:100%;min-height:2.9rem;border:0;border-radius:999px;background:var(--cel2);padding:.5rem 1rem .5rem 2.8rem;-webkit-appearance:none;appearance:none}
+.campo input::placeholder{color:var(--tx2);opacity:1}
+.campo input::-webkit-search-cancel-button{-webkit-appearance:none}
+.campo>svg{position:absolute;left:1rem;top:50%;width:1.2rem;height:1.2rem;transform:translateY(-50%);color:var(--tx2)}
+.campo button{position:absolute;right:0;top:0;width:44px;height:100%;display:grid;place-items:center;color:var(--tx2)}
+.campo button svg{width:1.1rem;height:1.1rem;stroke-width:2.6}
+.vazio{margin:auto;padding:3rem 1.5rem;text-align:center;display:grid;gap:.5rem;justify-items:center}
+.vazio h3{font-size:1.176rem}
+.vazio p{color:var(--tx2);max-width:22rem}
+.vazio .prim{margin-top:.8rem}
+
+/* barra de abas (largura compacta) */
+#abas{position:fixed;z-index:8;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:30rem;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);padding:4px;border-radius:999px;background:var(--vidro);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);box-shadow:0 0 0 1px var(--borda),var(--sombra)}
+#abas a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:54px;border-radius:999px;color:var(--tx);font-size:13px;line-height:1.2;font-weight:500}
+#abas svg{width:24px;height:24px}
+#abas a[aria-current]{color:var(--az);background:var(--az0)}
+#abas a:active{background:var(--cel2)}
+
+/* barra lateral (largura regular) */
+#lateral{display:none}
+@media (min-width:900px){
+  #app{display:grid;grid-template-columns:18.5rem minmax(0,1fr)}
+  #abas{display:none}
+  main{padding-bottom:3rem}
+  #lateral{display:block;position:sticky;top:12px;height:calc(100vh - 24px);height:calc(100dvh - 24px);margin:12px 0 12px 12px;padding:.6rem;overflow-y:auto;border-radius:1.35rem;background:var(--cel);box-shadow:0 0 0 1px var(--borda)}
+  #lateral h2{margin:1.1rem .7rem .3rem}
+  #lateral::-webkit-scrollbar{width:10px}
+  #lateral::-webkit-scrollbar-button{display:none}
+  #lateral::-webkit-scrollbar-track{margin:1.35rem 0}
+  #lateral::-webkit-scrollbar-thumb{border:3px solid transparent;border-radius:10px;background:var(--tx2) content-box;opacity:.5}
+  @supports not selector(::-webkit-scrollbar){#lateral{scrollbar-width:thin;scrollbar-color:var(--tx2) transparent}}
+  #lateral a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:2.35rem;padding:.3rem .7rem;border-radius:.7rem;color:var(--tx);font-size:.941rem;line-height:1.25}
+  #lateral a.s{grid-template-columns:minmax(0,1fr) auto}
+  #lateral a svg{width:1.25rem;height:1.25rem;color:var(--az)}
+  #lateral a .v{color:var(--tx2);font-size:.824rem;font-variant-numeric:tabular-nums}
+  #lateral a[aria-current]{background:var(--az0);color:var(--az);font-weight:600}
+  #lateral a[aria-current] .v{color:inherit}
+  .solta+h1{padding-top:1.9rem}
+}
+@media (hover:hover){
+  #lateral a:not([aria-current]):hover,a.linha:hover,label.alt:hover{background:var(--preme)}
+  .refaz:hover,.texto a:hover{text-decoration:underline}
+}
+
+/* texto muito grande ou coluna muito estreita: cada linha empilha título e valor */
+#abas:empty,#lateral:empty{display:none!important}
+main{container-type:inline-size}
+@container (max-width:15rem){
+  #vista{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+  .linha{grid-template-columns:minmax(0,1fr)}
+  .linha.com{grid-template-columns:auto minmax(0,1fr)}
+  .linha .v{grid-column:-2;white-space:normal}
+  .linha .v svg:not(.fora){display:none}
+  .alt,.itens>li{grid-template-columns:minmax(0,1fr);row-gap:.4rem}
+  .itens p{grid-column:1}
+  .prim,.sec{padding-inline:.6rem;-webkit-hyphens:manual;hyphens:manual}
+  .alt+.alt::before{left:1rem}
+}
+
+/* diálogos */
+dialog{border:0;padding:0;background:var(--cel);color:var(--tx);box-shadow:var(--sombra)}
+dialog::backdrop{background:rgba(0,0,0,.4)}
+#alerta{width:min(20rem,calc(100vw - 48px));border-radius:1.7rem;padding:1.2rem}
+#alerta p{margin-top:.4rem;font-size:.941rem;line-height:1.4}
+#alerta div{display:grid;gap:.5rem;margin-top:1.1rem}
+#alerta .perigo{background:color-mix(in srgb,var(--vm) 14%,transparent);color:var(--vm)}
+#painel{width:min(34rem,100vw);max-width:none;max-height:min(85vh,40rem);margin:auto auto 0;border-radius:1.7rem 1.7rem 0 0;padding:0 0 calc(1rem + env(safe-area-inset-bottom,0px));overflow-y:auto;background:var(--fundo)}
+#painel header{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:.8rem 1rem;background:var(--fundo)}
+#painel header h3{text-align:center}
+#painel>div{padding:0 1rem}
+@media (min-width:900px){#painel{margin:auto;border-radius:1.7rem}}
+@media (prefers-reduced-transparency:reduce){.barra::before,.redondo,#abas{background:var(--cel);-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:no-preference){.barra::before,.barra>.nome{transition:opacity .18s}}
+</style>
+</head>
+<body>
+<div id="app">
+  <nav id="lateral" aria-label="Navegação"></nav>
+  <main>
+    <div id="vista">
+      <header class="barra solta"></header>
+      <h1>Assuntos</h1>
+      <p class="sub">180 questões das provas para farmacêutico da PMMG.</p>
+      <p class="vazio" role="status" id="carrega">Abrindo as questões…</p>
+    </div>
+  </main>
+  <nav id="abas" aria-label="Seções"></nav>
+</div>
+<dialog id="alerta" aria-labelledby="alerta-t"></dialog>
+<dialog id="painel" aria-labelledby="painel-t"></dialog>
+<p id="aviso" class="leitor" aria-live="polite"></p>
+
+<script>
+{
+/* ---------- conteúdo fixo ---------- */
+const SECOES = ['Legislação e gestão', 'Manipulação e segurança', 'Farmacologia e clínica', 'Português', 'Direitos Humanos'];
+// as três partes da prova, na ordem do caderno
+const PARTES = [['p', 'Português'], ['h', 'Direitos Humanos'], ['f', 'Farmácia']];
+const TEMAS = [
+  ['leis', 'Leis, normas e ética', 0], ['produtos', 'Produtos para a saúde', 0],
+  ['gestao', 'Gestão, estoque e compras', 0], ['distribuicao', 'Distribuição e dispensação', 0],
+  ['farmacotecnica', 'Farmacotécnica', 1], ['calculos', 'Cálculos e preparo', 1],
+  ['seguranca', 'Segurança do paciente', 1], ['infeccao', 'Infecção e resíduos', 1],
+  ['clinica', 'Farmácia clínica', 2], ['onco', 'Oncologia', 2], ['antimicrobianos', 'Antimicrobianos', 2],
+  ['cardio', 'Coração e coagulação', 2], ['dor', 'Dor e sistema nervoso', 2], ['doencas', 'Diabetes, pulmão e fígado', 2],
+  ['interp', 'Interpretação de texto', 3], ['palavras', 'Morfologia e ortografia', 3],
+  ['sintaxe', 'Sintaxe e figuras de linguagem', 3], ['regencia', 'Concordância, regência e crase', 3],
+  ['dudh', 'Declaração Universal', 4], ['cadh', 'Convenção Americana', 4], ['cf', 'Constituição', 4], ['protecao', 'Leis de proteção', 4]
+];
+const QC = 'https://arquivos.qconcursos.com/prova/';
+// ritmo: minutos por questão na prova inteira (3 horas para 50 ou para 40 questões); vale: pontos por questão, de um total de 100
+const PROVAS = [
+  {a: 2024, nome: 'Farmacêutico hospitalar', data: '14 de abril de 2024', ritmo: 3.6, vale: 2, gab: '21 de maio de 2024',
+    pdf: QC + 'arquivo_prova/107986/pm-mg-2024-pm-mg-oficial-de-saude-farmaceutico-hospitalar-prova.pdf',
+    gabpdf: QC + 'arquivo_gabarito/107986/pm-mg-2024-pm-mg-oficial-de-saude-farmaceutico-hospitalar-gabarito.pdf'},
+  {a: 2023, nome: 'Farmácia', data: '21 de maio de 2023', ritmo: 3.6, vale: 2, gab: '21 de junho de 2023',
+    pdf: QC + 'arquivo_prova/94084/pm-mg-2023-pm-mg-farmacia-prova.pdf',
+    gabpdf: QC + 'arquivo_gabarito/94084/pm-mg-2023-pm-mg-farmacia-gabarito.pdf'},
+  {a: 2017, nome: 'Farmácia', data: '20 de agosto de 2017', ritmo: 4.5, vale: 2.5, gab: '11 de setembro de 2017',
+    pdf: QC + 'arquivo_prova/55439/pm-mg-2017-pm-mg-2-tenente-farmaceutico-prova.pdf',
+    gabpdf: QC + 'arquivo_gabarito/55439/pm-mg-2017-pm-mg-2-tenente-farmaceutico-gabarito.pdf'},
+  {a: 2013, nome: 'Farmacêutico', data: '6 de julho de 2014', ritmo: 4.5, vale: 2.5, gab: '29 de julho de 2014',
+    pdf: QC + 'arquivo_prova/39941/crs-pmmg-2014-pm-mg-2-tenente-farmaceutico-prova.pdf',
+    gabpdf: QC + 'arquivo_gabarito/39941/crs-pmmg-2014-pm-mg-2-tenente-farmaceutico-gabarito.pdf'}
+];
+const SUGESTOES = ['RDC 220', 'Portaria 344', 'RDC 67', 'Portaria 2.616', 'Resolução 549', 'RDC 222', 'Lei 14.133', 'dose unitária', 'varfarina', 'vancomicina', 'crase', 'Maria da Penha'];
+const ABAS = [['assuntos', 'Assuntos', 'livros'], ['provas', 'Provas', 'prova'], ['revisao', 'Revisão', 'volta'], ['busca', 'Busca', 'lupa']];
+const IC = {
+  livros: '<path d="M5 4v16M10 4v16M15 4.6l4.2 15"/><path d="M3 20h18" stroke-width="1.6"/>',
+  prova: '<path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M8.5 12h7M8.5 16h5"/>',
+  volta: '<path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4.5h4.5"/>',
+  lupa: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
+  esq: '<path d="m14.5 5-7 7 7 7" stroke-width="2.4"/>', dir: '<path d="m9.5 5 7 7-7 7" stroke-width="2.4"/>',
+  xis: '<path d="M6 6l12 12M18 6 6 18"/>', ok: '<path d="m5 12.5 4.6 4.6L19 7.5"/>',
+  marca: '<path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4.4L6 20V5a1 1 0 0 1 1-1z"/>',
+  circ: '<circle cx="12" cy="12" r="9" stroke-width="1.8"/>',
+  circok: '<circle cx="12" cy="12" r="9" stroke-width="1.8"/><path d="m8 12.3 2.8 2.8L16 9.6"/>',
+  circx: '<circle cx="12" cy="12" r="9" stroke-width="1.8"/><path d="m9 9 6 6M15 9l-6 6"/>',
+  circm: '<circle cx="12" cy="12" r="9" stroke-width="1.8"/><path d="M8 12h8"/>',
+  fora: '<path d="M8 16 17 7M9.5 7H17v7.5"/>', alerta: '<path d="M12 4 21 19.5H3z"/><path d="M12 10v4M12 16.8v.1"/>',
+  relogio: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+  grade: '<circle cx="6" cy="6" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="18" cy="6" r="1.6"/><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/><circle cx="6" cy="18" r="1.6"/><circle cx="12" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/>'
+};
+
+/* ---------- utilidades ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const fmt = s => esc(s).replace(/\*([^*]+)\*/g, '<i>$1</i>').replace(/~([^~]+)~/g, '<u>$1</u>');
+const enf = s => fmt(s).replace(/(?<![\wÀ-ÿ])(ÚNICA ALTERNATIVA|ÚNICA|INCORRET[AO]S?|CORRET[AO]S?|EXCETO|NÃO|PORQUE|AFIRMAR|OBRIGATÓRIA|ERRO)(?![\wÀ-ÿ])/g, '<b>$1</b>');
+const ic = (n, c = '') => `<svg viewBox="0 0 24 24" aria-hidden="true"${c ? ` class="${c}"` : ''}>${IC[n]}</svg>`;
+const pl = (n, um, mais) => n === 1 ? um : mais;
+const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const tempo = m => { m = Math.round(m); const h = Math.floor(m / 60), r = m % 60; return h ? `${h} h${r ? ' ' + r + ' min' : ''}` : `${r} min`; };
+const calmo = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
+
+/* ---------- o que a pessoa respondeu (fica neste navegador) ---------- */
+const CHAVE = 'farmacia-pmmg';
+let E = {v: 1, r: {}, m: {}, u: null, s: {}}, guardaOk = true;
+const le = () => {
+  try {
+    const x = JSON.parse(localStorage.getItem(CHAVE));
+    if (!x || x.v !== 1) return;
+    for (const k of ['r', 'm', 's']) if (x[k] && typeof x[k] === 'object') E[k] = x[k];
+    E.u = x.u && typeof x.u.h === 'string' ? x.u : null;
+  } catch (_) { guardaOk = false; }
+};
+le();
+const guarda = () => { try { localStorage.setItem(CHAVE, JSON.stringify(E)); guardaOk = true; } catch (_) { guardaOk = false; } };
+
+let Q = [], POR = {}, L = null, sel = null, tique = 0, desceu = 0;
+const rol = {};
+
+const est = q => !q.g ? 'x' : !E.r[q.id] ? '' : E.r[q.id].o === q.g ? 'c' : 'e';
+const DIZ = {x: 'anulada', c: 'certa', e: 'errada', '': 'não respondida'};
+const conta = qs => { const n = {v: 0, r: 0, c: 0}; for (const q of qs) { if (!q.g) continue; n.v++; const s = est(q); if (s) { n.r++; if (s === 'c') n.c++; } } return n; };
+const daProva = a => Q.filter(q => q.a === a);
+const doTema = t => Q.filter(q => q.t === t).sort((x, y) => y.a - x.a || x.n - y.n);  // prova mais nova primeiro
+const nomeTema = t => TEMAS.find(x => x[0] === t)[1];
+
+// lista de questões por trás de cada endereço
+function lista(h) {
+  if (h.startsWith('a-')) { const t = TEMAS.find(x => x[0] === h.slice(2)); return t && {t: t[1], q: doTema(t[0])}; }
+  if (h.startsWith('p-')) { const p = PROVAS.find(x => 'p-' + x.a === h); return p && {t: 'Prova de ' + p.a, q: daProva(p.a)}; }
+  if (h === 'r-erradas') return {t: 'Erradas', q: Q.filter(q => est(q) === 'e')};
+  if (h === 'r-pendentes') return {t: 'Não feitas', q: Q.filter(q => est(q) === '')};
+  if (h === 'r-marcadas') return {t: 'Marcadas', q: Q.filter(q => E.m[q.id])};
+  return null;
+}
+
+/* ---------- peças ---------- */
+const topo = (t, sub, volta) => `<header class="barra${volta ? '' : ' solta'}">${volta ? `<a class="redondo" href="#${volta}" data-volta aria-label="Voltar">${ic('esq')}</a>` : ''}<span class="nome" aria-hidden="true">${esc(t)}</span></header><h1 tabindex="-1">${esc(t)}</h1>${sub ? `<p class="sub">${sub}</p>` : ''}`;
+const linha = (href, t, v = '', d = '', extra = '') => `<a class="linha" href="#${href}"${extra}><span class="t">${t}${d ? `<span class="d">${d}</span>` : ''}</span><span class="v">${v}${ic('dir')}</span></a>`;
+const ICEST = {c: 'circok', e: 'circx', x: 'circm', '': 'circ'};
+const linhaQ = (q, comAno = true) => { const s = est(q); return `<a class="linha com" href="#q-${q.id}" data-q="${q.id}">${ic(ICEST[s], 'est ' + s)}<span class="t">${fmt(q.h)}<span class="d">${comAno ? q.a + ', questão ' + q.n : esc(nomeTema(q.t))}${q.g ? '' : ', anulada'}${E.m[q.id] ? ', marcada' : ''}</span><span class="leitor">, ${DIZ[s]}</span></span><span class="v">${ic('dir')}</span></a>`; };
+const folha = (qs, de, attr) => `<div class="grupo folha">${qs.map(q => { const s = de(q); return `<button type="button" class="num ${s.c}" ${attr}="${q.id}" aria-label="Questão ${q.n}, ${s.d}">${q.n}${s.i ? ic(s.i) : ''}</button>`; }).join('')}</div>`;
+const porParte = (qs, de, attr, dir, tag = 'h2') => PARTES.map(([k, nome]) => { const g = qs.filter(q => q.p === k); return g.length ? `<${tag} class="par"><span>${nome}</span><span>${dir(g)}</span></${tag}>${folha(g, de, attr)}` : ''; }).join('');
+const marcaFolha = q => { const s = est(q); return {c: s, d: DIZ[s], i: s === 'c' ? 'ok' : s === 'e' ? 'xis' : ''}; };
+
+/* ---------- telas ---------- */
+function telaAssuntos() {
+  const n = conta(Q);
+  let h = topo('Assuntos', n.r ? `${n.r} de ${n.v} questões respondidas, ${n.c} ${pl(n.c, 'certa', 'certas')}.` : `${Q.length} questões das provas para farmacêutico da PMMG.`);
+  const c = continua();
+  if (c) h += `<h2>Continuar</h2><div class="grupo">${linha('q-' + c.id, esc(c.t), '', `Questão ${c.i + 1} de ${c.n}`, ' data-continua')}</div>`;
+  SECOES.forEach((s, i) => {
+    h += `<h2>${s}</h2><div class="grupo">${TEMAS.filter(t => t[2] === i).map(t => { const k = conta(doTema(t[0])); return linha('a-' + t[0], t[1], `${k.r} de ${k.v}`); }).join('')}</div>`;
+  });
+  return h;
+}
+function continua() {
+  if (!E.u) return null;
+  const l = lista(E.u.h); if (!l || !/^[ap]-/.test(E.u.h)) return null;
+  let i = l.q.findIndex(q => q.id === E.u.id); if (i < 0) return null;
+  if (est(l.q[i])) { const p = [...l.q.slice(i + 1), ...l.q.slice(0, i)].find(q => est(q) === ''); if (!p) return null; i = l.q.indexOf(p); }
+  return {h: E.u.h, t: l.t, id: l.q[i].id, i, n: l.q.length};
+}
+function telaLista(h) {
+  const l = lista(h), tema = h.startsWith('a-'), k = conta(l.q), pend = l.q.filter(q => est(q) === '').length;
+  if (!l.q.length) {
+    const V = {'r-erradas': ['Nenhuma errada', 'As questões que você errar ficam aqui para refazer.'], 'r-pendentes': ['Tudo respondido', 'Todas as questões já têm resposta.'], 'r-marcadas': ['Nenhuma marcada', 'Durante uma questão, toque no marcador do canto para guardar aqui.']}[h];
+    return topo(l.t, '', 'revisao') + `<div class="vazio"><h3>${V[0]}</h3><p>${V[1]}</p></div>`;
+  }
+  const n = l.q.length, qts = `${n} ${pl(n, 'questão', 'questões')}`;
+  const sub = tema && k.r ? `${k.r} de ${k.v} respondidas, ${k.c} ${pl(k.c, 'certa', 'certas')}.` : `${qts}.`;
+  const bt = h === 'r-erradas' ? 'Refazer erradas' : h === 'r-marcadas' ? 'Refazer marcadas' : !pend ? 'Refazer todas' : k.r && tema ? 'Continuar' : 'Começar';
+  return topo(l.t, sub, tema ? 'assuntos' : 'revisao') + `<div class="botoes"><button type="button" class="prim" data-comeca="${h}">${bt}</button></div><div class="grupo solo">${l.q.map(q => linhaQ(q)).join('')}</div>`;
+}
+function telaProvas() {
+  return topo('Provas', 'As quatro provas do concurso com vaga para farmacêutico.') +
+    `<div class="grupo solo">${PROVAS.map(p => { const k = conta(daProva(p.a)); return linha('p-' + p.a, p.a, `${k.r} de ${k.v}`, p.nome); }).join('')}</div>
+    <p class="rod">Cada prova tem Português, Direitos Humanos e Farmácia.</p>
+    <div class="grupo solo">${linha('sobre', 'Sobre o material')}</div>`;
+}
+function telaProva(p) {
+  const qs = daProva(p.a), an = qs.filter(q => !q.g).length, s = E.s[p.a], feitas = s ? Object.keys(s.o).length : 0;
+  let b;
+  if (!s) b = `<button type="button" class="prim" data-sim="${p.a}">Fazer simulado</button>`;
+  else if (!s.f) b = `<button type="button" class="prim" data-sim="${p.a}">Continuar simulado</button>`;
+  else b = `<a class="prim" href="#s-${p.a}-fim">Ver resultado do simulado</a><button type="button" class="sec" data-sim-novo="${p.a}">Refazer simulado</button>`;
+  return topo('Prova de ' + p.a, `${p.nome}. Aplicada em ${p.data}.`, 'provas') +
+    `<div class="botoes">${b}</div><p class="rod">${s && !s.f ? `${s.p === 't' ? 'Prova inteira' : 'Só farmácia'}: ${feitas} de ${doSim(p.a).length} respondidas, ${tempo(s.t / 60)} usados.` : `A prova dá 3 horas. A correção só aparece no fim.`}</p>
+    ${porParte(qs, marcaFolha, 'data-q', g => { const k = conta(g); return `${k.r} de ${k.v}`; })}
+    <p class="rod">Toque em um número para abrir a questão com comentário.${an ? ` ${an} ${pl(an, 'anulada aparece riscada', 'anuladas aparecem riscadas')}.` : ''}</p>
+    <h2>Documentos da banca</h2><div class="grupo">
+    <a class="linha" href="${p.pdf}" target="_blank" rel="noopener"><span class="t">Prova completa em PDF</span><span class="v">${ic('fora', 'fora')}</span></a>
+    <a class="linha" href="${p.gabpdf}" target="_blank" rel="noopener"><span class="t">Gabarito oficial em PDF<span class="d">De ${p.gab}, depois dos recursos</span></span><span class="v">${ic('fora', 'fora')}</span></a></div>`;
+}
+function telaRevisao() {
+  const n = conta(Q), er = n.r - n.c, mc = Q.filter(q => E.m[q.id]).length;
+  let h = topo('Revisão', '');
+  if (!n.r && !mc) return h + `<div class="vazio"><h3>Nada para revisar ainda</h3><p>Responda a algumas questões. As erradas e o desempenho por assunto aparecem aqui.</p><a class="prim" href="#assuntos">Ver assuntos</a></div>`;
+  if (n.r) h += `<h2>Desempenho</h2><div class="grupo placar"><p class="g">${n.c} de ${n.r} ${pl(n.r, 'certa', 'certas')} (${pct(n.c, n.r)}%)</p><div class="fita" aria-hidden="true"><i class="c" style="width:${100 * n.c / n.v}%"></i><i class="e" style="width:${100 * er / n.v}%"></i></div><p class="legenda"><span>${ic('ok')}${n.c} ${pl(n.c, 'certa', 'certas')}</span><span>${ic('xis')}${er} ${pl(er, 'errada', 'erradas')}</span><span>${n.v - n.r} por fazer</span></p></div>`;
+  const com = (ico, cls, href, t, v) => `<a class="linha com" href="#${href}">${ic(ico, 'est ' + cls)}<span class="t">${t}</span><span class="v">${v}${ic('dir')}</span></a>`;
+  h += `<h2>Para refazer</h2><div class="grupo">${com('circx', 'e', 'r-erradas', 'Erradas', er)}${com('circ', '', 'r-pendentes', 'Não feitas', n.v - n.r)}${com('marca', '', 'r-marcadas', 'Marcadas', mc)}</div>`;
+  const pt = TEMAS.map(t => ({t, k: conta(doTema(t[0]))})).filter(x => x.k.r).sort((a, b) => a.k.c / a.k.r - b.k.c / b.k.r || b.k.r - a.k.r);
+  if (pt.length) h += `<h2>Por assunto, do menor acerto ao maior</h2><div class="grupo">${pt.map(({t, k}) => linha('a-' + t[0], t[1], `${pct(k.c, k.r)}%`, `${k.c} de ${k.r} ${pl(k.r, 'certa', 'certas')}`)).join('')}</div>`;
+  if (n.r) h += `<div class="grupo solo"><button type="button" class="linha perigo" data-apaga><span class="t">Apagar respostas</span></button></div>`;
+  h += `<p class="rod">${guardaOk ? 'As respostas ficam guardadas só neste navegador.' : 'Este navegador não deixa guardar as respostas. Elas somem quando a página fecha.'}</p>`;
+  return h;
+}
+let termo = '';
+function telaBusca() {
+  return topo('Busca', '') + `<div class="campo">${ic('lupa')}<input id="termo" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Norma, fármaco ou tema" aria-label="Buscar nas questões" value="${esc(termo)}"><button type="button" data-limpa aria-label="Limpar busca"${termo ? '' : ' hidden'}>${ic('xis')}</button></div><div id="achados">${achados()}</div>`;
+}
+function acha(t) {
+  const p = norm(t).split(/\s+/).filter(Boolean); if (!p.length) return [];
+  return Q.map(q => ({q, n: p.every(x => q.b.includes(x)) ? (p.every(x => q.bt.includes(x)) ? 2 : 1) : 0})).filter(x => x.n).sort((a, b) => b.n - a.n || b.q.a - a.q.a || a.q.n - b.q.n).map(x => x.q);
+}
+function achados() {
+  if (!termo.trim()) return `<h2>Sugestões</h2><div class="grupo">${SUGESTOES.map(s => `<button type="button" class="linha" data-sugere="${esc(s)}"><span class="t">${esc(s[0].toUpperCase() + s.slice(1))}</span><span class="v">${acha(s).length}${ic('dir')}</span></button>`).join('')}</div>`;
+  const r = acha(termo);
+  if (!r.length) return `<div class="vazio"><h3>Nenhuma questão com “${esc(termo.trim())}”</h3><p>Tente só o número da norma ou o nome genérico do fármaco.</p></div>`;
+  return `<h2>${r.length} ${pl(r.length, 'questão', 'questões')}</h2><div class="grupo">${r.map(q => linhaQ(q)).join('')}</div>`;
+}
+function telaSobre() {
+  const b = (t, x) => `<h3>${t}</h3><p>${x}</p>`;
+  return topo('Sobre o material', '', 'provas') + `<div class="grupo texto">
+    ${b('Questões', 'São as 180 questões das provas de 2013, 2017, 2023 e 2024: 124 de Farmácia, 38 de Português e 18 de Direitos Humanos. A de 2024 é a de farmacêutico hospitalar. O texto é o da prova, inclusive os erros de digitação.')}
+    ${b('Textos de apoio', 'Os contos, a crônica e os artigos de Português têm autores com direitos reservados e não foram copiados. A questão leva à página da prova em PDF. Em duas questões de 2017, um trecho de autor aparece resumido, com aviso.')}
+    ${b('Gabarito', 'É o oficial, publicado pela banca depois dos recursos. Dez questões foram anuladas. Elas aparecem com comentário e ficam fora das contas de estudo. No simulado da prova inteira, o ponto delas vai para todos, como manda o edital.')}
+    ${b('Comentários', 'Foram escritos pelo Claude, com base nas normas citadas e em conhecimento geral. Nenhum farmacêutico nem professor revisou. Norma, lei e diretriz mudam: confira se continuam valendo antes da prova.')}
+    ${b('Respostas', 'Ficam guardadas só neste navegador. Em outro aparelho, o estudo começa do zero.')}
+    ${b('Independência', 'Este material não tem vínculo com a Polícia Militar de Minas Gerais.')}</div>`;
+}
+
+/* ---------- questão ---------- */
+const dada = q => !q.g ? 'X' : L.modo === 'simulado' ? null : L.modo === 'refazer' || L.limpa[q.id] ? L.resp[q.id] || null : E.r[q.id] ? E.r[q.id].o : null;
+function abre(h, id, modo, q) { L = {h, t: lista(h) ? lista(h).t : 'Busca', q, modo, resp: {}, limpa: {}}; vai('q-' + id); }
+function telaQuestao(q) {
+  const i = L.q.indexOf(q), sim = L.modo === 'simulado', r = dada(q), ult = i === L.q.length - 1, k = q.k;
+  const s = r === 'X' ? 'x' : !r ? '' : r === q.g ? 'c' : 'e';
+  const canto = sim ? `<button type="button" class="redondo" data-painel aria-label="Folha de respostas">${ic('grade')}</button>`
+    : `<button type="button" class="redondo" data-marca aria-pressed="${!!E.m[q.id]}" aria-label="Marcar questão">${ic('marca')}</button>`;
+  let h = `<header class="barra"><button type="button" class="redondo" data-fecha aria-label="Fechar">${ic('xis')}</button><span class="nome sempre">${esc(L.t)}<small id="passo">${passo(i)}</small></span>${canto}</header>
+    <h1 class="leitor" tabindex="-1">Prova de ${q.a}, questão ${q.n}. ${i + 1} de ${L.q.length}</h1>
+    <p class="sub origem" aria-hidden="true">Prova de ${q.a}, questão ${q.n}</p>`;
+  const res = !s ? '' : `<div class="res ${s} novo" id="res" tabindex="-1">${ic(s === 'c' ? 'circok' : s === 'e' ? 'circx' : 'circm')}<span>${s === 'c' ? 'Certa' : s === 'e' ? `${r === '-' ? 'Em branco' : 'Errada'}<small>A resposta é ${q.g}.</small>` : 'Anulada pela banca<small>Na prova, o ponto foi para todos.</small>'}</span></div>`;
+  // itens e colunas ganham a correção no próprio lugar; o resultado vem logo antes deles
+  const corte = q.e.findIndex(b => 'ivc'.includes(b[0])), item = s && k.i ? k.i : null;
+  let ni = 0;
+  const junta = bs => {
+    let o = '', aberta = '';
+    const fecha = () => { if (aberta) o += aberta === 'x' ? '</div>' : '</ol>'; aberta = ''; }, pdf = PROVAS.find(p => p.a === q.a).pdf;
+    for (const b of bs) {
+      if (b[0] === 'i' || b[0] === 'v') {
+        if (aberta !== b[0]) { fecha(); o += '<ol class="itens">'; aberta = b[0]; }
+        const c = item && item[ni++], tx = b[0] === 'i' ? b[2] : b[1];
+        o += `<li><span class="r">${b[0] === 'i' ? b[1] + '.' : c ? (c[0] ? '(V)' : '(F)') : '(&nbsp;&nbsp;)'}</span><p>${fmt(tx)}</p>${c ? `<p class="nota novo"><b>${(k.lb || ['Verdadeiro.', 'Falso.'])[c[0] ? 0 : 1]}</b> ${fmt(c[1])}</p>` : ''}</li>`;
+        continue;
+      }
+      if (b[0] === 'x') {
+        if (aberta !== 'x') { fecha(); o += '<div class="grupo">'; aberta = 'x'; }
+        o += `<a class="linha" href="${pdf}#page=${b[3]}" target="_blank" rel="noopener"><span class="t">${fmt(b[1])}<span class="d">${esc(b[2])}</span></span><span class="v">${ic('fora', 'fora')}</span></a>`;
+        continue;
+      }
+      fecha();
+      if (b[0] === 'n') o += `<p class="rod">${fmt(b[1])} <a class="elo" href="${pdf}#page=${b[2]}" target="_blank" rel="noopener">Ver a página ${b[2]} do PDF</a></p>`;
+      else if (b[0] === 'p') o += `<p>${enf(b[1])}</p>`;
+      else if (b[0] === 'b') o += `<div class="quadro">${b[1] ? `<h3>${esc(b[1])}</h3>` : ''}${b[2].map(x => `<p>${fmt(x)}</p>`).join('')}</div>`;
+      else if (b[0] === 't') o += `<div class="tab" tabindex="0" role="region" aria-label="Tabela da questão"><table><thead><tr>${b[1].map(x => `<th scope="col">${esc(x)}</th>`).join('')}</tr></thead><tbody>${b[2].map(l => `<tr>${l.map(x => `<td>${fmt(x)}</td>`).join('')}</tr>`).join('')}</tbody></table>${b[3] ? `<p>${esc(b[3])}</p>` : ''}</div>`;
+      else if (b[0] === 'c') {
+        const nome = Object.fromEntries(b[1]);
+        o += `<ul class="colunas">${b[1].map(x => `<li><span class="r">${x[0]}</span><span>${fmt(x[1])}</span></li>`).join('')}</ul><ol class="itens">${b[2].map((x, j) => { const c = item && item[j]; return `<li><span class="r">${c ? `(${c[0]})` : '(&nbsp;&nbsp;)'}</span><p>${fmt(x)}</p>${c ? `<p class="nota novo"><b>${fmt(nome[c[0]].replace(/\.$/, ''))}.</b> ${fmt(c[1])}</p>` : ''}</li>`; }).join('')}</ol>`;
+      }
+    }
+    fecha(); return o;
+  };
+  if (s && corte > -1 && k.i) h += `<div class="enun">${junta(q.e.slice(0, corte))}</div>${res}<div class="enun">${junta(q.e.slice(corte))}</div>`;
+  else h += `<div class="enun" id="enun">${junta(q.e)}</div>${res}`;
+  // alternativas
+  if (!s) {
+    const m = sim ? L.sim.o[q.id] : sel;
+    h += `<div class="grupo alts" role="radiogroup" aria-label="Alternativas">${q.o.map((t, j) => { const l = 'ABCD'[j]; return `<label class="alt"><input type="radio" name="alt" id="alt-${l}" value="${l}"${m === l ? ' checked' : ''}><span class="letra" aria-hidden="true">${l}</span><span class="tx"><span class="leitor">${l}. </span>${fmt(t)}</span></label>`; }).join('')}</div>`;
+  } else {
+    h += `<ul class="grupo alts">${q.o.map((t, j) => {
+      const l = 'ABCD'[j], c = q.g === l ? 'certa' : r === l ? 'errada' : '', nota = k.o && k.o[l];
+      return `<li class="alt fim ${c}"><span class="letra" aria-hidden="true">${c ? ic(c === 'certa' ? 'ok' : 'xis') : l}</span><span class="tx">${c ? '' : `<span class="leitor">${l}. </span>`}${c ? `<b>${l}.</b> ` : ''}${fmt(t)}${c ? `<span class="selo">${r === l ? 'Sua resposta' : 'Gabarito'}</span>` : ''}${nota ? `<span class="nota novo" style="display:block">${fmt(nota)}</span>` : ''}</span></li>`; }).join('')}</ul>
+    <section class="grupo texto novo"><h3>Comentário</h3>${k.r.map(x => `<p>${fmt(x)}</p>`).join('')}${k.x ? `<h3 class="lj">${ic('alerta')}Atenção</h3><p>${fmt(k.x)}</p>` : ''}${k.m ? `<h3>${ic('relogio')}Mudou depois da prova</h3><p>${fmt(k.m)}</p>` : ''}${k.f || k.l ? `<h3>Fonte</h3>${k.f ? `<p>${fmt(k.f)}</p>` : ''}${(k.l || []).map(x => `<p><a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}${ic('fora')}</a></p>`).join('')}` : ''}</section>
+    <p class="rod">Comentário escrito pelo Claude, sem revisão de especialista.</p>${s === 'x' ? '' : '<button type="button" class="refaz" data-refaz>Refazer esta questão</button>'}`;
+  }
+  const bt = sim ? (ult ? 'Entregar' : 'Próxima') : !s ? 'Responder' : ult ? 'Concluir' : 'Próxima';
+  h += `<div class="folga"></div><div class="acoes"><button type="button" class="redondo" data-anda="-1" aria-label="Questão anterior"${i ? '' : ' disabled'}>${ic('esq')}</button><button type="button" class="prim" id="acao" data-acao="${bt}"${!s && !sim && !sel ? ' disabled' : ''}>${bt}</button><button type="button" class="redondo" data-anda="1" aria-label="Próxima questão"${ult ? ' disabled' : ''}>${ic('dir')}</button></div>`;
+  return h;
+}
+const passo = i => `${i + 1} de ${L.q.length}${L.modo === 'simulado' ? ', ' + tempo(Math.floor(L.sim.t / 60)) : ''}`;
+
+/* ---------- simulado ---------- */
+// p: 't' é a prova inteira; sem p ou com 'f', só farmácia (era o único tipo antes)
+const doSim = a => daProva(a).filter(q => q.g && (E.s[a].p === 't' || q.p === 'f'));
+function escolhe(a) {
+  const val = daProva(a).filter(q => q.g), s = E.s[a], c = s && s.f ? doSim(a).filter(q => s.o[q.id] === q.g).length : -1;
+  alerta(c < 0 ? 'Fazer simulado' : 'Refazer o simulado?', c < 0 ? 'Escolha o que vai cair.' : `O resultado anterior, de ${c} ${pl(c, 'certa', 'certas')}, será apagado.`,
+    [[`Prova inteira, ${val.length} questões`, c < 0 ? 'prim' : 'sec', () => simula(a, true, 't')], [`Só farmácia, ${val.filter(q => q.p === 'f').length} questões`, 'sec', () => simula(a, true, 'f')], ['Cancelar', 'sec']]);
+}
+function simula(a, novo, p) {
+  if (novo || !E.s[a]) E.s[a] = {o: {}, i: 0, t: 0, f: 0, p};
+  guarda(); vai('s-' + a);
+}
+function preparaSim(a) {
+  const s = E.s[a]; if (!s || s.f) return false;
+  if (!L || L.modo !== 'simulado' || L.sim !== s) L = {h: 'p-' + a, a, t: 'Simulado ' + a, q: doSim(a), modo: 'simulado', sim: s, resp: {}, limpa: {}};
+  return true;
+}
+function entrega() {
+  const s = L.sim, falta = L.q.length - Object.keys(s.o).length, fim = () => {
+    s.f = Date.now();
+    for (const q of L.q) if (s.o[q.id]) E.r[q.id] = {o: s.o[q.id], t: s.f};
+    guarda(); const a = L.a; L = null; troca('s-' + a + '-fim');
+  };
+  if (!falta) return fim();
+  alerta(`${pl(falta, 'Falta', 'Faltam')} ${falta} ${pl(falta, 'questão', 'questões')}`, 'As que ficarem em branco contam como erradas.', [['Entregar assim', 'sec', fim], ['Voltar ao simulado', 'prim']]);
+}
+// nota como na prova: de 0 a 100, com o ponto das anuladas para todos
+const virg = n => String(n).replace('.', ',');
+function notaCheia(p, c, de, an) {
+  const n = (c + an) * p.vale, f = 60 - n;
+  return `<p class="g">Nota ${virg(n)} de 100</p><div class="fita" aria-hidden="true"><i class="c" style="width:${n}%"></i><b></b></div>
+    <p class="sub">${f > 0 ? `${pl(f, 'Faltou 1 ponto', `Faltaram ${virg(f)} pontos`)} para o mínimo de 60.` : 'Atinge o mínimo de 60 pontos.'}</p>
+    <p class="sub">${c} de ${de} certas${an ? `, mais ${an} ${pl(an, 'anulada, que vale', 'anuladas, que valem')} para todos` : ''}. Cada questão vale ${virg(p.vale)} pontos.</p>`;
+}
+function telaFim(p) {
+  const s = E.s[p.a], qs = doSim(p.a), inteira = s.p === 't', an = daProva(p.a).filter(q => !q.g).length, c = qs.filter(q => s.o[q.id] === q.g).length, x = pct(c, qs.length), err = qs.filter(q => s.o[q.id] !== q.g);
+  const de = q => { const o = s.o[q.id]; return !o ? {c: '', d: 'em branco'} : o === q.g ? {c: 'c', d: 'certa', i: 'ok'} : {c: 'e', d: 'errada', i: 'xis'}; };
+  const pt = TEMAS.map(t => ({t, q: qs.filter(q => q.t === t[0])})).filter(z => z.q.length).map(z => ({...z, c: z.q.filter(q => s.o[q.id] === q.g).length})).sort((a, b) => a.c / a.q.length - b.c / b.q.length);
+  return topo('Resultado', `Simulado da prova de ${p.a}.`, 'p-' + p.a) +
+    `<div class="grupo solo placar">${inteira ? notaCheia(p, c, qs.length, an) : `<p class="g">${c} de ${qs.length} certas (${x}%)</p><div class="fita" aria-hidden="true"><i class="c" style="width:${100 * c / qs.length}%"></i></div><p class="sub">${x >= 60 ? 'Atinge o' : 'Abaixo do'} mínimo de 60%, que na prova vale para o total com Português e Direitos Humanos.</p>`}<p class="sub">Tempo: ${tempo(s.t / 60)}. ${inteira ? 'A prova dá 3 horas.' : `No ritmo da prova seriam ${tempo(qs.length * p.ritmo)}.`}</p></div>
+    <div class="botoes">${err.length ? `<button type="button" class="prim" data-rever="${p.a}">Ver as que não acertei (${err.length})</button>` : ''}<button type="button" class="sec" data-sim-novo="${p.a}">Refazer simulado</button></div>
+    ${porParte(qs, de, 'data-fim', g => `${g.filter(q => s.o[q.id] === q.g).length} de ${g.length}`)}<p class="rod">Toque em um número para ver a questão com comentário.</p>
+    <h2>Por assunto, do menor acerto ao maior</h2><div class="grupo">${pt.map(z => linha('a-' + z.t[0], z.t[1], `${z.c} de ${z.q.length}`)).join('')}</div>`;
+}
+// abre questão corrigida a partir do resultado, sem mexer no progresso
+function abreFim(a, id, qs) { const s = E.s[a]; L = {h: 's-' + a + '-fim', t: 'Simulado ' + a, q: qs, modo: 'refazer', resp: {...s.o}, limpa: {}}; for (const q of qs) if (!L.resp[q.id]) L.resp[q.id] = '-'; vai('q-' + id); }
+
+/* ---------- navegação ---------- */
+const aqui = () => { try { return decodeURIComponent(location.hash.slice(1)) || 'assuntos'; } catch (_) { return 'assuntos'; } };
+function vai(h) { rol[atual] = scrollY; if (aqui() === h) return mostra(); desceu++; location.hash = h; }
+function troca(h) { if (aqui() === h) return mostra(); location.replace('#' + h); }
+function fecha() { const v = L ? L.h : 'assuntos', alvo = v === 'busca' || v.startsWith('s-') || lista(v) ? v : 'assuntos'; if (desceu > 0) { desceu--; history.back(); setTimeout(() => { if (aqui().startsWith('q-') || /^s-\d+$/.test(aqui())) troca(alvo); }, 250); } else troca(alvo); }
+let atual = '';
+function mostra() {
+  if (!Q.length) return;
+  const h = aqui(), mudou = h !== atual, de = atual; let html = '', aba = 'assuntos', tela = h, m;
+  if (tique) { clearInterval(tique); tique = 0; guarda(); }
+  if ((m = h.match(/^q-(\d{4}-\d+)$/)) && POR[m[1]]) {
+    const q = POR[m[1]];
+    if (!L || L.modo === 'simulado' || !L.q.includes(q)) {
+      const u = E.u && E.u.id === q.id && lista(E.u.h), z = u && u.q.includes(q) ? E.u.h : 'p-' + q.a, l = lista(z);
+      L = {h: z, t: l.t, q: l.q, modo: 'estudo', resp: {}, limpa: {}};
+    }
+    if (mudou) sel = null;
+    if (L.modo === 'estudo' && /^[ap]-/.test(L.h)) { E.u = {h: L.h, id: q.id}; guarda(); }
+    html = telaQuestao(q); aba = L.h.startsWith('a-') ? 'assuntos' : L.h.startsWith('r-') ? 'revisao' : L.h === 'busca' ? 'busca' : 'provas'; tela = L.h;
+  } else if ((m = h.match(/^s-(\d{4})$/)) && preparaSim(+m[1])) {
+    L.sim.i = Math.min(Math.max(0, L.sim.i | 0), L.q.length - 1); html = telaQuestao(L.q[L.sim.i]); aba = 'provas'; tela = 'p-' + m[1];
+    tique = setInterval(() => { if (document.hidden) return; L.sim.t++; if (L.sim.t % 10 === 0) guarda(); if (L.sim.t % 60 === 0 && $('#passo')) $('#passo').textContent = passo(L.sim.i); }, 1000);
+  } else if ((m = h.match(/^s-(\d{4})-fim$/)) && E.s[m[1]] && E.s[m[1]].f) { html = telaFim(PROVAS.find(p => p.a === +m[1])); aba = 'provas'; tela = 'p-' + m[1]; }
+  else if ((m = h.match(/^s-(\d{4})(-fim)?$/)) && lista('p-' + m[1])) return troca('p-' + m[1]);
+  else if (h === 'provas') { html = telaProvas(); aba = 'provas'; }
+  else if (h === 'sobre') { html = telaSobre(); aba = tela = 'provas'; }
+  else if (h === 'revisao') { html = telaRevisao(); aba = 'revisao'; }
+  else if (h === 'busca') { html = telaBusca(); aba = 'busca'; }
+  else if (h.startsWith('p-') && lista(h)) { html = telaProva(PROVAS.find(p => 'p-' + p.a === h)); aba = 'provas'; }
+  else if (/^[ar]-/.test(h) && lista(h)) { html = telaLista(h); aba = h[0] === 'a' ? 'assuntos' : 'revisao'; }
+  else { html = telaAssuntos(); tela = 'assuntos'; }
+  const jogando = /^q-|^s-\d{4}$/.test(h) && html.includes('class="acoes"');
+  atual = h;
+  document.body.className = jogando ? 'tocando' : /^(assuntos|provas|revisao|busca)$/.test(h) ? '' : 'dentro';
+  $('#vista').innerHTML = html;
+  $('#abas').innerHTML = ABAS.map(a => `<a href="#${a[0]}"${a[0] === aba ? ' aria-current="page"' : ''}>${ic(a[2])}<span>${a[1]}</span></a>`).join('');
+  $('#lateral').innerHTML = ABAS.map(a => `<a href="#${a[0]}"${a[0] === tela || (aba === a[0] && !tela.startsWith('a-')) ? ' aria-current="page"' : ''}>${ic(a[2])}<span>${a[1]}</span></a>`).join('') + [['Farmácia', 0, 2], ['Português', 3, 3], ['Direitos Humanos', 4, 4]].map(g => `<h2>${g[0]}</h2>` + TEMAS.filter(t => t[2] >= g[1] && t[2] <= g[2]).map(t => { const k = conta(doTema(t[0])); return `<a class="s" href="#a-${t[0]}"${tela === 'a-' + t[0] ? ' aria-current="page"' : ''}><span>${t[1]}</span><span class="v">${k.r}/${k.v}</span></a>`; }).join('')).join('');
+  olhaTitulo();
+  if (mudou) {
+    scrollTo(0, jogando ? 0 : rol[h] || 0);
+    // com mouse, a busca já abre pronta para digitar; no toque, o teclado cobriria as sugestões
+    const t = h === 'busca' && !de.startsWith('q-') && matchMedia('(pointer: fine)').matches ? $('#termo') : $('#vista h1'); if (de && t) t.focus({preventScroll: true});
+  }
+}
+let olho;
+function olhaTitulo() {
+  if (olho) olho.disconnect();
+  const b = $('#vista .barra'), t = $('#vista .origem') || $('#vista h1'); if (!b || !t) return;
+  olho = new IntersectionObserver(x => b.classList.toggle('fixa', !x[0].isIntersecting && x[0].boundingClientRect.top < 60), {rootMargin: '-52px 0px 0px 0px'});
+  olho.observe(t);
+}
+
+/* ---------- ações ---------- */
+function responde(q) {
+  if (!sel) return;
+  if (L.modo === 'refazer' || L.limpa[q.id]) L.resp[q.id] = sel;
+  E.r[q.id] = {o: sel, t: Date.now()}; guarda();
+  const s = sel === q.g; sel = null; mostra();
+  $('#aviso').textContent = s ? 'Certa.' : `Errada. A resposta é ${q.g}.`;
+  const r = $('#res'); if (r) { r.focus({preventScroll: true}); r.scrollIntoView({block: 'start', behavior: calmo() ? 'auto' : 'smooth'}); }
+}
+function anda(d) {
+  if (L.modo === 'simulado') { L.sim.i += d; guarda(); mostra(); scrollTo(0, 0); $('#vista h1').focus({preventScroll: true}); return; }
+  const q = POR[aqui().slice(2)], n = L.q[L.q.indexOf(q) + d]; if (n) troca('q-' + n.id);
+}
+function comeca(h) {
+  const l = lista(h), pend = l.q.filter(q => est(q) === ''), refaz = h === 'r-erradas' || h === 'r-marcadas' || !pend.length;
+  const c = !refaz && continua(), id = refaz ? l.q.find(q => q.g) || l.q[0] : c && c.h === h ? POR[c.id] : pend[0];
+  abre(h, id.id, refaz ? 'refazer' : 'estudo', refaz ? l.q.filter(q => q.g || h === 'r-marcadas') : l.q);
+}
+function alerta(t, x, bs) {
+  const d = $('#alerta');
+  d.innerHTML = `<h3 id="alerta-t">${esc(t)}</h3><p>${esc(x)}</p><div>${bs.map((b, i) => `<button type="button" class="${b[1]}" data-i="${i}">${esc(b[0])}</button>`).join('')}</div>`;
+  d.onclick = e => { const b = e.target.closest('[data-i]'); if (!b) return; d.close(); const f = bs[b.dataset.i][2]; if (f) f(); };
+  d.showModal();
+}
+function painel() {
+  const d = $('#painel'), s = L.sim, n = Object.keys(s.o).length;
+  d.innerHTML = `<header><button type="button" class="redondo" data-fecha-painel aria-label="Fechar">${ic('xis')}</button><h3 id="painel-t">Folha de respostas</h3></header><div>${porParte(L.q, q => ({c: (s.o[q.id] ? 'f' : '') + (L.q[s.i] === q ? ' aqui' : ''), d: s.o[q.id] ? 'respondida' : 'em branco'}), 'data-pula', g => `${g.filter(q => s.o[q.id]).length} de ${g.length}`, 'h4')}<p class="rod" style="margin:.5rem 16px 0">${n} de ${L.q.length} respondidas.</p><div class="botoes"><button type="button" class="prim" data-entrega>Entregar</button></div></div>`;
+  d.onclick = e => {
+    if (e.target === d || e.target.closest('[data-fecha-painel]')) return d.close();
+    const p = e.target.closest('[data-pula]'); if (p) { d.close(); s.i = L.q.findIndex(q => q.id === p.dataset.pula); guarda(); mostra(); scrollTo(0, 0); return; }
+    if (e.target.closest('[data-entrega]')) { d.close(); entrega(); }
+  };
+  d.showModal();
+}
+document.addEventListener('click', e => {
+  if (!Q.length) { if (e.target.closest('[data-tenta]')) carrega(); return; }
+  if (e.metaKey || e.ctrlKey) return;
+  const a = e.target.closest('a[href^="#"],button'); if (!a || a.closest('dialog')) return;
+  const d = a.dataset, h = aqui(), q = h.startsWith('q-') ? POR[h.slice(2)] : null;
+  if (d.q) { e.preventDefault(); const z = lista(h) ? h : h === 'busca' ? 'busca' : 'p-' + POR[d.q].a; return abre(z, d.q, 'estudo', z === 'busca' ? acha(termo) : lista(z).q); }
+  if ('continua' in d) { e.preventDefault(); const c = continua(); return abre(c.h, c.id, 'estudo', lista(c.h).q); }
+  if (d.fim) { const n = +h.slice(2, 6); return abreFim(n, d.fim, doSim(n)); }
+  if (d.rever) { const n = +d.rever, r = doSim(n).filter(x => E.s[n].o[x.id] !== x.g); return abreFim(n, r[0].id, r); }
+  if (d.comeca) return comeca(d.comeca);
+  if (d.sim) return E.s[d.sim] ? simula(+d.sim) : escolhe(+d.sim);
+  if (d.simNovo) return escolhe(+d.simNovo);
+  if ('volta' in d) { e.preventDefault(); const alvo = a.getAttribute('href').slice(1); return desceu > 0 && ultima === alvo ? (desceu--, history.back()) : troca(alvo); }
+  if ('fecha' in d) return fecha();
+  if ('marca' in d) { if (E.m[q.id]) delete E.m[q.id]; else E.m[q.id] = 1; guarda(); a.setAttribute('aria-pressed', !!E.m[q.id]); $('#aviso').textContent = E.m[q.id] ? 'Questão marcada.' : 'Marcação retirada.'; return; }
+  if ('painel' in d) return painel();
+  if (d.anda) return anda(+d.anda);
+  if (d.acao === 'Responder') return responde(q);
+  if (d.acao === 'Próxima') return anda(1);
+  if (d.acao === 'Concluir') return fecha();
+  if (d.acao === 'Entregar') return entrega();
+  if ('refaz' in d) { L.limpa[q.id] = 1; delete L.resp[q.id]; sel = null; mostra(); scrollTo(0, 0); $('#vista h1').focus({preventScroll: true}); return; }
+  if ('apaga' in d) { const n = Object.keys(E.r).length; return alerta('Apagar as respostas?', `${n} ${pl(n, 'resposta', 'respostas')} e os simulados deste navegador serão apagados. As questões marcadas ficam.`, [['Apagar', 'sec perigo', () => { E.r = {}; E.s = {}; E.u = null; guarda(); mostra(); }], ['Cancelar', 'sec']]); }
+  if (d.sugere) { termo = d.sugere; mostra(); scrollTo(0, 0); return; }
+  if ('limpa' in d) { termo = ''; mostra(); $('#termo').focus(); return; }
+  if (a.tagName === 'A') { e.preventDefault(); const alvo = a.getAttribute('href').slice(1); if (alvo === h) return scrollTo({top: 0, behavior: calmo() ? 'auto' : 'smooth'}); vai(alvo); }
+});
+document.addEventListener('change', e => {
+  if (e.target.name !== 'alt') return;
+  if (L.modo === 'simulado') { L.sim.o[L.q[L.sim.i].id] = e.target.value; guarda(); }
+  else { sel = e.target.value; $('#acao').disabled = false; }
+});
+document.addEventListener('input', e => { if (e.target.id !== 'termo') return; termo = e.target.value; $('[data-limpa]').hidden = !termo; $('#achados').innerHTML = achados(); });
+document.addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]') || !document.body.classList.contains('tocando')) return;
+  const k = e.key.toLowerCase(), j = 'abcd'.indexOf(k) > -1 ? 'abcd'.indexOf(k) : '1234'.indexOf(k);
+  if (k.length === 1 && j > -1) { const r = $('#alt-' + 'ABCD'[j]); if (r) { r.checked = true; r.focus(); r.dispatchEvent(new Event('change', {bubbles: true})); } }
+  else if (e.key === 'Enter' && !e.target.closest('button,a')) { e.preventDefault(); const b = $('#acao'); if (!b.disabled) b.click(); }
+  else if ((e.key === 'ArrowRight' || e.key === 'ArrowLeft') && e.target.name !== 'alt') { const b = document.querySelector(`[data-anda="${e.key === 'ArrowRight' ? 1 : -1}"]`); if (b && !b.disabled) b.click(); }
+  else if (e.key === 'Escape') fecha();
+});
+let ultima = '';
+addEventListener('hashchange', () => { ultima = atual; mostra(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden && tique) guarda(); });
+// outra aba respondeu: esta passa a mostrar o mesmo progresso
+addEventListener('storage', e => { if (e.key !== CHAVE || !e.newValue) return; le(); if (tique && L.sim) E.s[L.a] = L.sim; if (Q.length && !document.body.classList.contains('tocando')) mostra(); });
+
+/* ---------- começo ---------- */
+function carrega() {
+  $('#vista .vazio').textContent = 'Abrindo as questões…';
+  fetch('questoes.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+    Q = d;
+    const plano = b => b[0] === 'c' ? b[1].flat().concat(b[2]).join(' ') : b[0] === 't' ? b.slice(1).flat(2).join(' ') : b[0] === 'b' ? b[1] + ' ' + b[2].join(' ') : b.slice(1).join(' ');
+    for (const q of Q) {
+      q.p = 'fffph'[TEMAS.find(t => t[0] === q.t)[2]]; POR[q.id] = q; q.bt = norm(q.h + ' ' + nomeTema(q.t));
+      q.b = norm([q.h, nomeTema(q.t), q.a, q.e.map(plano).join(' '), q.o.join(' '), q.k.r.join(' '), q.k.m || '', q.k.x || '', q.k.f || ''].join(' ').replace(/\*/g, ''));
+    }
+    mostra();
+  }).catch(() => { $('#vista .vazio').innerHTML = '<h3>As questões não abriram</h3><p>Verifique a conexão e tente de novo.</p><button type="button" class="prim" data-tenta>Tentar de novo</button>'; });
+}
+carrega();
+}
+</script>
+</body>
+</html>
